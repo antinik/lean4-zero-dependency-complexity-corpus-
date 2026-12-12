@@ -31,6 +31,7 @@
 4. **M251 — Quantum Amplitude Estimation (`QAE` Quadratic Speedup `O(1/eps)`)** (`QuantumAmplitudeEstimation_M251.lean`, MD5 `26fb5e27f084a0adf8a327687d2238d4`) — `10.5281/zenodo.25135635`
 5. **M252 — Superdense Coding (`2 Bits/Qubit` via Shared Bell Pair)** (`SuperdenseCodingTeleportation_M252.lean`, MD5 `d95709d6fd5c9321690961a0273afb70`) — `10.5281/zenodo.25135726`
 6. **M253 — ZK Arithmetic Circuit S-Box Upper Bounds (MiMC `x^3` & Poseidon `x^5`)** (`ZKCircuitUpperBounds_M253.lean`, MD5 `22e454f609320586d14e505e22938a96`) — `10.5281/zenodo.25135896`
+7. **M254 — Bonami–Beckner Noise Operator & Symmetric `q`-Stability Threshold (`q = 9` vs `q = 10`)** (`BonamiBecknerQStability_M254.lean`, MD5 `434759e348cf64555eaad98dca840bd9`) — `10.5281/zenodo.25137403`
 
 ## Quick Verification
 
