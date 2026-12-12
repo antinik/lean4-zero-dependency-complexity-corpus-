@@ -11,7 +11,7 @@
 3. **Complexity Theory Barriers & Proof Complexity (27 Modules)** — Relativization, Natural Proofs, Algebrization, Karp–Lipton, Williams, GCT, `AC0-Frege`, `LK`, `Cutting Planes`, `SoS` (`10.5281/zenodo.25103844`)
 4. **Karchmer–Wigderson & `NC1 != mNC1` (Modules M234–M238)** — KW equivalence, Fooling Sets, Savitch reachability (`10.5281/zenodo.25103525`)
 
-## 2. Quantum Complexity & Oracle Separations (Modules M239–M246)
+## 2. Quantum Complexity, Oracle Separations & Quantum Info (Modules M239–M247)
 
 1. **M239 — Clifford+T & `P <= BQP`** (`QuantumComplexity_M239.lean`, MD5 `13887a7356db8c7796ebb53aaaab745e`) — `10.5281/zenodo.25024537`
 2. **M240 — Bernstein–Vazirani & `P^A != BQP^A`** (`BernsteinVaziraniOracle_M240.lean`, MD5 `9e10648f1f19a14c972d9cc231724fce`) — `10.5281/zenodo.25104972`
@@ -21,6 +21,16 @@
 6. **M244 — Quantum Fourier Transform & Shor Reduction** (`QuantumFourierOrderFinding_M244.lean`, MD5 `2b198c6f968bce23b2eb0eac51c8602b`) — `10.5281/zenodo.25107919`
 7. **M245 — Forrelation & `BQP^A` vs `PH^A`** (`ForrelationBQP_PH_M245.lean`, MD5 `4ce282fcd80c7b45a2c7e7a547f51e7c`) — `10.5281/zenodo.25120406`
 8. **M246 — Unitary Evolution & `BQP`-Completeness** (`QuantumCircuitEvalBQPComplete_M246.lean`, MD5 `9874843c71be3d223d83920a784714d7`) — `10.5281/zenodo.25121817`
+9. **M247 — Holevo–Nayak Bound & `n`-Qubit Channel Capacity** (`HolevoBoundQuantumInfo_M247.lean`, MD5 `290de4c3c73f81ca57070e762ee07c47`) — `10.5281/zenodo.25133403`
+
+## 3. Classical, Quantum & ZK Circuit Upper Bounds (Modules M248–M253)
+
+1. **M248 — Lupanov `(k, s)`-Representation & `O(2^n / n)` Circuit Upper Bound** (`LupanovUpperBound_M248.lean`, MD5 `d843ff9dd5289182dfc13e04c3a7d4a7`) — `10.5281/zenodo.25134060`
+2. **M249 — Barrington's Theorem (Width-5 `S_5` Branching Programs, Length `<= 4^d`)** (`BarringtonWidth5_M249.lean`, MD5 `b3df658ced56696a49d583c8b6100c41`) — `10.5281/zenodo.25134423`
+3. **M250 — Savitch's Theorem (`NSPACE(s) <= DSPACE(s^2)`)** (`SavitchUpperBound_M250.lean`, MD5 `b241d59f2ca09d21aa366f2a1b226a51`) — Zenodo deposit staged
+4. **M251 — Quantum Amplitude Estimation (`QAE` Quadratic Speedup `O(1/eps)`)** (`QuantumAmplitudeEstimation_M251.lean`, MD5 `26fb5e27f084a0adf8a327687d2238d4`) — Zenodo deposit staged
+5. **M252 — Superdense Coding (`2 Bits/Qubit` via Shared Bell Pair)** (`SuperdenseCodingTeleportation_M252.lean`, MD5 `d95709d6fd5c9321690961a0273afb70`) — Zenodo deposit staged
+6. **M253 — ZK Arithmetic Circuit S-Box Upper Bounds (MiMC `x^3` & Poseidon `x^5`)** (`ZKCircuitUpperBounds_M253.lean`, MD5 `22e454f609320586d14e505e22938a96`) — Zenodo deposit staged
 
 ## Quick Verification
 
@@ -29,4 +39,3 @@ Download any `.lean` deposit file and run:
 ```bash
 lean <ModuleName>.lean
 ```
-# lean4-zero-dependency-complexity-corpus-
