@@ -27,10 +27,10 @@
 
 1. **M248 — Lupanov `(k, s)`-Representation & `O(2^n / n)` Circuit Upper Bound** (`LupanovUpperBound_M248.lean`, MD5 `d843ff9dd5289182dfc13e04c3a7d4a7`) — `10.5281/zenodo.25134060`
 2. **M249 — Barrington's Theorem (Width-5 `S_5` Branching Programs, Length `<= 4^d`)** (`BarringtonWidth5_M249.lean`, MD5 `b3df658ced56696a49d583c8b6100c41`) — `10.5281/zenodo.25134423`
-3. **M250 — Savitch's Theorem (`NSPACE(s) <= DSPACE(s^2)`)** (`SavitchUpperBound_M250.lean`, MD5 `b241d59f2ca09d21aa366f2a1b226a51`) — Zenodo deposit staged
-4. **M251 — Quantum Amplitude Estimation (`QAE` Quadratic Speedup `O(1/eps)`)** (`QuantumAmplitudeEstimation_M251.lean`, MD5 `26fb5e27f084a0adf8a327687d2238d4`) — Zenodo deposit staged
-5. **M252 — Superdense Coding (`2 Bits/Qubit` via Shared Bell Pair)** (`SuperdenseCodingTeleportation_M252.lean`, MD5 `d95709d6fd5c9321690961a0273afb70`) — Zenodo deposit staged
-6. **M253 — ZK Arithmetic Circuit S-Box Upper Bounds (MiMC `x^3` & Poseidon `x^5`)** (`ZKCircuitUpperBounds_M253.lean`, MD5 `22e454f609320586d14e505e22938a96`) — Zenodo deposit staged
+3. **M250 — Savitch's Theorem (`NSPACE(s) <= DSPACE(s^2)`)** (`SavitchUpperBound_M250.lean`, MD5 `b241d59f2ca09d21aa366f2a1b226a51`) — `10.5281/zenodo.25135498`
+4. **M251 — Quantum Amplitude Estimation (`QAE` Quadratic Speedup `O(1/eps)`)** (`QuantumAmplitudeEstimation_M251.lean`, MD5 `26fb5e27f084a0adf8a327687d2238d4`) — `10.5281/zenodo.25135635`
+5. **M252 — Superdense Coding (`2 Bits/Qubit` via Shared Bell Pair)** (`SuperdenseCodingTeleportation_M252.lean`, MD5 `d95709d6fd5c9321690961a0273afb70`) — `10.5281/zenodo.25135726`
+6. **M253 — ZK Arithmetic Circuit S-Box Upper Bounds (MiMC `x^3` **M253 — ZK Arithmetic Circuit S-Box Upper Bounds (MiMC `x^3` & Poseidon `x^5`)** (`ZKCircuitUpperBounds_M253.lean`, MD5 `22e454f609320586d14e505e22938a96`) — Zenodo deposit staged Poseidon `x^5`)** (`ZKCircuitUpperBounds_M253.lean`, MD5 `22e454f609320586d14e505e22938a96`) — `10.5281/zenodo.25135896`
 
 ## Quick Verification
 
