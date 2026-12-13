@@ -34,7 +34,7 @@
 7. **M254 — Bonami–Beckner Noise Operator & Symmetric `q`-Stability Threshold (`q = 9` vs `q = 10`)** (`BonamiBecknerQStability_M254.lean`, MD5 `434759e348cf64555eaad98dca840bd9`) — `10.5281/zenodo.25137403`
 8. **M255 — Bonami–Beckner Noise Operator & Symmetric `q`-Stability Lower Endpoint (`q = 1/2`)** (`BonamiBecknerLowerEndpoint_M255.lean`, MD5 `44f8d30db25a780a45a287dab88575db`) — `10.5281/zenodo.25153734`
 9. **M256 — Bonami–Beckner `(2, 4)`-Hypercontractivity & Sharp Threshold `ρ² <= 1/3`** (`BonamiBecknerHypercontractivity_M256.lean`, MD5 `5d0f8fe1aae2d82cd63d26bc33a45a43`) — `10.5281/zenodo.25154116`
-10. **M257 — Boolean Influence & Discrete Poincaré Inequality (`Var(f) <= I(f)`)** (`BooleanPoincareInfluence_M257.lean`, MD5 `99207ba12bc119536671772c6deb7cfa`) — Zenodo deposit staged
+10. **M257 — Boolean Influence & Discrete Poincaré Inequality (`Var(f) <= I(f)`)** (`BooleanPoincareInfluence_M257.lean`, MD5 `99207ba12bc119536671772c6deb7cfa`) — `10.5281/zenodo.25154425`
 
 ## Quick Verification
 
