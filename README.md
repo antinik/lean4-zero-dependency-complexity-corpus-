@@ -43,3 +43,16 @@ Download any `.lean` deposit file and run:
 ```bash
 lean <ModuleName>.lean
 ```
+
+### Latest Formalized Modules (M258–M265, Lean 4.35.0 `Init`-Only)
+
+| Module | File | Zenodo DOI | MD5 Checksum |
+| :--- | :--- | :--- | :--- |
+| **M258** | `QuantumNoCloningBellViolation_M258.lean` | [`10.5281/zenodo.25186383`](https://doi.org) | `96576cf94af056b750a6d29f9b9faa94` |
+| **M259** | `QuantumPolynomialMethod_M259.lean` | [`10.5281/zenodo.25186643`](https://doi.org) | `fd2d6fa01361bf217882c3d7de99aba6` |
+| **M260** | `HuangSensitivityTheorem_M260.lean` | [`10.5281/zenodo.25187070`](https://doi.org) | `47adbe140b7cee6687f43207e67fe69e` |
+| **M261** | `QuantumCommunicationComplexity_M261.lean` | [`10.5281/zenodo.25187758`](https://doi.org) | `feaeb2465e4c9cbb63fbc1cc213a5112` |
+| **M262** | `ValiantVaziraniIsolation_M262.lean` | [`10.5281/zenodo.25197043`](https://doi.org) | `2cf93bd7296f5bc2095fe2bc506a086d` |
+| **M263** | `SparsificationETH_M263.lean` | [`10.5281/zenodo.25197296`](https://doi.org) | `3ca20c4d8edcd16e2f805ee2af5a69a7` |
+| **M264** | `BLRLinearityPCP_M264.lean` | [`10.5281/zenodo.25197562`](https://doi.org) | `a98df7bde70c358046cb0f5b97d58f9c` |
+| **M265** | `QuantumErrorCorrectionKnillLaflamme_M265.lean` | [`10.5281/zenodo.25197816`](https://doi.org) | `a34950b677f1118e2f94150922c54d73` |
