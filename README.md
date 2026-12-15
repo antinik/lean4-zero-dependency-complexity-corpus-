@@ -56,3 +56,15 @@ lean <ModuleName>.lean
 | **M263** | `SparsificationETH_M263.lean` | [`10.5281/zenodo.25197296`](https://doi.org) | `3ca20c4d8edcd16e2f805ee2af5a69a7` |
 | **M264** | `BLRLinearityPCP_M264.lean` | [`10.5281/zenodo.25197562`](https://doi.org) | `a98df7bde70c358046cb0f5b97d58f9c` |
 | **M265** | `QuantumErrorCorrectionKnillLaflamme_M265.lean` | [`10.5281/zenodo.25197816`](https://doi.org) | `a34950b677f1118e2f94150922c54d73` |
+
+### Latest Formalized Modules (M266-M272, Lean 4.35.0 Init-Only)
+
+| Module | File | Zenodo DOI | MD5 Checksum |
+| :--- | :--- | :--- | :--- |
+| **M266** | `M266_LexLeaderSymmetryBreaking.lean` | `10.5281/zenodo.25253226` | `90a4d76a20456e76fb3e787aefe632be` |
+| **M267** | `M267_YaoMinimaxPrinciple.lean` | `10.5281/zenodo.25253724` | `cad4c271ca8868c24b48011ffb02780b` |
+| **M268** | `M268_CookLevinTableauReduction.lean` | `10.5281/zenodo.25254066` | `2dbaaea5d505664e4776a0ef10fc2e39` |
+| **M269** | `M269_GreedyDeltaPlusOneColoring.lean` | `10.5281/zenodo.25254366` | `824f6ba5894f097f98d87f587fa6ec4b` |
+| **M270** | `M270_MarkovChebyshevConcentration.lean` | `10.5281/zenodo.25254732` | `1a1fda28d87a0de3baf230a3dceb5a3b` |
+| **M271** | `M271_CauchySchwarzLagrangeIdentity.lean` | `10.5281/zenodo.25254872` | `0599cd61a4c55ee15bcd2c20ce4c1fa8` |
+| **M272** | `M272_CubeAndConquerUNSATSoundness.lean` | `10.5281/zenodo.25255111` | `17c6d7b0a1132d6afe39b7a3eaf8c035` |
